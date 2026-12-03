@@ -11,6 +11,8 @@ finish-args:
   - --socket=fallback-x11
   # Tray Icon
   - --talk-name=org.kde.StatusNotifierWatcher
+  # Suspend and resume profile notifications
+  - --system-talk-name=org.freedesktop.login1
   # Udev Check
   - --filesystem=host-etc:ro
   - --filesystem=host:ro
